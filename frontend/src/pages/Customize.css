@@ -1,0 +1,92 @@
+.container {
+    font-family: 'Montserrat', sans-serif; /* Modern, clean font */
+    max-width: 650px;
+    margin: 40px auto; /* Increased margin for better spacing */
+    padding: 40px; /* Increased padding for spacious feel */
+    background: #f9f9f9; /* Light, subtle background */
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); /* More pronounced shadow */
+    transition: box-shadow 0.3s ease; /* Smooth shadow transition */
+  }
+  
+  .container:hover {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1); /* Slightly more shadow on hover */
+  }
+  
+  .title {
+    text-align: center;
+    margin-bottom: 30px; /* Increased margin */
+    color: #333;
+    font-size: 2.2rem; /* Larger, more impactful title */
+    font-weight: 600; /* Semi-bold for emphasis */
+    letter-spacing: -0.5px; /* Tighter letter spacing */
+  }
+  
+  .customization-form {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* Grid layout for labels and inputs */
+    gap: 15px; /* Increased gap */
+  }
+  
+  label {
+    font-weight: 500; /* Medium font weight */
+    color: #555;
+    align-self: center; /* Vertically center labels */
+  }
+  
+  select,
+  input[type="number"],
+  input[type="text"] {
+    padding: 12px 15px; /* Increased padding */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit; /* Inherit font from container */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  select:focus,
+  input[type="number"]:focus,
+  input[type="text"]:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2); /* Softer shadow */
+  }
+  
+  button[type="submit"] {
+    grid-column: 1 / 3; /* Span across both columns */
+    background-color: #007bff;
+    color: white;
+    padding: 14px 25px; /* Increased padding */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600; /* Semi-bold button text */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Added transform transition */
+  }
+  
+  button[type="submit"]:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px); /* Slight lift on hover */
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .container {
+      padding: 30px;
+      margin: 20px auto;
+    }
+  
+    .customization-form {
+      grid-template-columns: 1fr; /* Stack labels and inputs */
+    }
+  
+    label {
+      grid-column: 1; /* Ensure labels are in the first column */
+    }
+  
+    button[type="submit"] {
+      grid-column: 1; /* Button spans the full width */
+    }
+  }

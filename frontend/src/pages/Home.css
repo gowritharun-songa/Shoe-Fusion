@@ -1,0 +1,251 @@
+/* General Home Page Styling */
+.home {
+  text-align: center;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+.home h2 {
+  font-size: 36px;
+  color: #343a40;
+  margin-bottom: 20px;
+}
+
+.home p {
+  font-size: 18px;
+  color: #6c757d;
+  margin-bottom: 30px;
+}
+
+/* Section Styling */
+.section {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.section h3 {
+  font-size: 28px;
+  color: #343a40;
+  margin-bottom: 10px;
+}
+
+.section p {
+  font-size: 16px;
+  color: #6c757d;
+  margin-bottom: 20px;
+}
+
+/* Section Images */
+.section-images {
+  display: flex;
+  justify-content: center;
+}
+
+.section-images img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Section Images Row */
+.section-images-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.section-images-row img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-images-row img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Main Categories Section */
+.home-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.category {
+  text-align: center;
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.category h3 {
+  font-size: 20px;
+  color: #343a40;
+  margin: 10px 0;
+}
+
+.category p {
+  font-size: 14px;
+  color: #6c757d;
+  padding: 0 10px 10px;
+}
+
+.category button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.category button:hover {
+  background-color: #0056b3;
+}
+
+.category:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* About Us Section */
+.about-section {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.about-section h3 {
+  font-size: 28px;
+  color: #343a40;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  font-size: 16px;
+  color: #6c757d;
+  margin-bottom: 20px;
+}
+
+.about-section img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Discounts Section */
+.discount-section {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.discount-section h3 {
+  font-size: 28px;
+  color: #343a40;
+  margin-bottom: 20px;
+}
+
+.discount-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.discount-card {
+  text-align: center;
+  width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.discount-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.discount-card p {
+  font-size: 16px;
+  color: #343a40;
+  padding: 10px;
+}
+
+.discount-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home-images,
+  .discount-images {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .category,
+  .discount-card {
+    width: 90%;
+  }
+
+  .section-images img {
+    width: 90%; /* Adjust image width for smaller screens */
+    height: auto;
+  }
+
+  .section-images-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section-images-row img {
+    width: 90%; /* Adjust image width for smaller screens */
+    height: auto;
+  }
+
+  .home h2 {
+    font-size: 28px; /* Adjust heading size for smaller screens */
+  }
+
+  .section h3 {
+    font-size: 24px; /* Adjust section heading size */
+  }
+
+  .section p {
+    font-size: 14px; /* Adjust paragraph font size */
+  }
+}
